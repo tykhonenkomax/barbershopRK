@@ -22,7 +22,7 @@ test('shows the increased Max prices in the top-barber tab', () => {
         { title: 'Стрижка+моделювання бороди', price: '1000' },
         { title: 'Моделювання бороди', price: '450' },
         { title: 'Батько та син', price: '1050' },
-        { title: 'Батько та два сини', price: '1450' },
+        { title: 'Батько та два сини', price: '1550' },
         { title: 'Дитяча стрижка (до 12 років)', price: '700' },
         { title: 'Стрижка наголо + моделювання бороди', price: '800' },
         { title: 'Стрижка кучерявого волосся', price: '800' }
