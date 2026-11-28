@@ -29,19 +29,36 @@ test('shows the increased Max prices in the top-barber tab', () => {
     ]);
 });
 
-test('keeps the senior-barber prices at their published values', () => {
+test('shows the supplied senior-barber prices', () => {
     const { container } = render(<Tabs />);
     fireEvent.click(screen.getByText('Старший'));
 
     expect(getActiveRows(container)).toEqual([
-        { title: 'Стрижка', price: '700' },
-        { title: 'Стрижка машинкою', price: '600' },
-        { title: 'Подовжена стрижка', price: '700' },
-        { title: 'Стрижка+моделювання бороди', price: '850' },
+        { title: 'Стрижка', price: '750' },
+        { title: 'Стрижка машинкою', price: '650' },
+        { title: 'Подовжена стрижка', price: '750' },
+        { title: 'Стрижка+моделювання бороди', price: '900' },
         { title: 'Моделювання бороди', price: '400' },
-        { title: 'Батько та син', price: '950' },
-        { title: 'Батько та два сини', price: '1150' },
+        { title: 'Батько та син', price: '1050' },
+        { title: 'Батько та два сини', price: '1500' },
         { title: 'Дитяча стрижка (до 12 років)', price: '650' },
         { title: 'Стрижка наголо + моделювання бороди', price: '750' }
+    ]);
+});
+
+test('shows the supplied barber prices', () => {
+    const { container } = render(<Tabs />);
+    fireEvent.click(screen.getByText('Барбер'));
+
+    expect(getActiveRows(container)).toEqual([
+        { title: 'Стрижка', price: '450' },
+        { title: 'Стрижка машинкою', price: '400' },
+        { title: 'Подовжена стрижка', price: '-\\-' },
+        { title: 'Стрижка+моделювання бороди', price: '550' },
+        { title: 'Моделювання бороди', price: '250' },
+        { title: 'Батько та син', price: '-\\-' },
+        { title: 'Батько та два сини', price: '-\\-' },
+        { title: 'Дитяча стрижка (до 12 років)', price: '400' },
+        { title: 'Стрижка наголо + моделювання бороди', price: '500' }
     ]);
 });

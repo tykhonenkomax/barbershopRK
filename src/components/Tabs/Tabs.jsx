@@ -123,19 +123,19 @@ const tabContents = [
         contentData: [
             {
                 title: "Стрижка",
-                price: "700"
+                price: "750"
             },
             {
                 title: "Стрижка машинкою",
-                price: "600"
+                price: "650"
             },
             {
                 title: "Подовжена стрижка",
-                price: "700"
+                price: "750"
             },
             {
                 title: "Стрижка+моделювання бороди",
-                price: "850"
+                price: "900"
             },
             {
                 title: "Моделювання бороди",
@@ -143,11 +143,11 @@ const tabContents = [
             },
             {
                 title: "Батько та син",
-                price: "950"
+                price: "1050"
             },
             {
                 title: "Батько та два сини",
-                price: "1150"
+                price: "1500"
             },
             {
                 title: "Дитяча стрижка (до 12 років)",
@@ -165,11 +165,11 @@ const tabContents = [
         contentData: [
             {
                 title: "Стрижка",
-                price: "400"
+                price: "450"
             },
             {
                 title: "Стрижка машинкою",
-                price: "350"
+                price: "400"
             },
             {
                 title: "Подовжена стрижка",
@@ -177,7 +177,7 @@ const tabContents = [
             },
             {
                 title: "Стрижка+моделювання бороди",
-                price: "500"
+                price: "550"
             },
             {
                 title: "Моделювання бороди",
@@ -193,11 +193,11 @@ const tabContents = [
             },
             {
                 title: "Дитяча стрижка (до 12 років)",
-                price: "350"
+                price: "400"
             },
             {
                 title: "Стрижка наголо + моделювання бороди",
-                price: "450"
+                price: "500"
             }
         ]
     }
