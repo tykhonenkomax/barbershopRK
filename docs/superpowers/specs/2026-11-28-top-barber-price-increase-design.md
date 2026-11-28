@@ -6,7 +6,7 @@ The Max price list supplied by the user matches the site's `Топ` tab, not the
 
 ## Scope
 
-Restore the `Старший` tab to its original published values. Increase every Max service shown in the supplied price list by 50 UAH in the `Топ` tab and add the missing curly-hair service.
+Restore the `Старший` tab to its original published values. Increase the Max services shown in the supplied price list by 50 UAH in the `Топ` tab, except for the later explicit `Батько та два сини — 1550` override, and add the missing curly-hair service.
 
 | Service | Screenshot | New |
 | --- | ---: | ---: |

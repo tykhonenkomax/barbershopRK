@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Correct the earlier local change by restoring `Старший` and increasing the ten Max prices in `Топ` by 50 UAH.
+**Goal:** Correct the earlier local change by restoring `Старший`, applying the requested Max increases in `Топ`, and honoring the later `Батько та два сини — 1550` override.
 
 **Architecture:** Keep the existing static tab data and rendering. Replace the focused regression test so it verifies both the corrected Max price list and the restored non-target senior price list, then make the smallest data-only production change.
 
@@ -10,7 +10,7 @@
 
 ## Global Constraints
 
-- Apply the screenshot prices plus 50 UAH to `Топ / Max`.
+- Apply the screenshot prices plus 50 UAH to `Топ / Max`, except `Батько та два сини`, which the user explicitly set to 1550 UAH.
 - Add `Стрижка кучерявого волосся` as the tenth `Топ` service with a price of 800 UAH.
 - Restore `Старший` to its original published values.
 - Leave `Барбер`, booking data, layout, styling, dependencies, and deployment unchanged.
