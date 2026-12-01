@@ -39,27 +39,32 @@
     }
 
     &__descr {       
-        margin-top: 1rem;        
+        margin-top: 1rem;
+
+        & p + p {
+            margin-top: 1.5rem;
+        }
     }
 
     &__btn {
         margin-top:4rem;
     }
 
-    @media screen and (max-width: 1024px) {
+    @media screen and (max-width: 1280px) {
         & {
             display: flex;
             align-items:center;
             justify-content: center;            
             
 
-            &__img {
-                position: absolute;
-                top: 0;
-                left: 0;
-                z-index: -1;
-                opacity: .3;          
-            }
+                &__img {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    height: 100%;
+                    z-index: -1;
+                    opacity: .3;          
+                }
 
             &__inner {
                 flex-basis: auto;               

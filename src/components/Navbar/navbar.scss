@@ -101,18 +101,24 @@
         display: none;
     }
 
-    @media screen and (max-width: 1024px) {
+    @media screen and (max-width: 1280px) {
         & { 
            width: auto;
            margin-left: auto;
            margin-right: 0;
 
-            &__hamburger,
-            &__close {
-                font-size: $text-mfont-size;
-                margin-top: 6px;
-                z-index: 10;           
-            }
+                &__hamburger,
+                &__close {
+                    background: none;
+                    border: 0;
+                    color: inherit;
+                    cursor: pointer;
+                    font-size: $text-mfont-size;
+                    line-height: 1;
+                    margin-top: 6px;
+                    padding: 0;
+                    z-index: 10;           
+                }
 
             &__close {
                 font-size: 3rem;
@@ -128,28 +134,31 @@
             
             &__wrapper {
                 position: absolute;
-                overflow: hidden;
-                top: 0;
-                left: 0;
-                transform: translateX(1000px);
-                width: 100vw;
-                height: 100vh;
-                background-color: $container-color;
+                    overflow: hidden;
+                    top: 0;
+                    left: 0;
+                    transform: translateX(100%);
+                    visibility: hidden;
+                    pointer-events: none;
+                    width: 100vw;
+                    height: 100vh;
+                    background-color: $container-color;
                 backdrop-filter: blur(26px);
                 z-index: 2;
                 flex-direction: column;
-                justify-content: center;
-                text-align: center;
-                
-                &.show {
-                    transition: .3s ease-in-out; 
-                    transform: translateX(0);
+                    justify-content: center;
+                    text-align: center;
+                    transition: transform .3s ease-in-out;
+                    
+                    &.show {
+                        transform: translateX(0);
+                        visibility: visible;
+                        pointer-events: auto;
+                    }
+                    &.hide { 
+                        transform: translateX(100%);
+                    }
                 }
-                &.hide { 
-                    transition: .3s ease-in-out; 
-                    transform: translateX(1000px);
-                }
-            }
 
             .nav {
                 z-index: 10;

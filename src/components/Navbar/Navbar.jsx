@@ -58,9 +58,30 @@ const Navbar = () => {
 
     return (
         <nav className='navbar'>
-            <div className={!menuShow ? "navbar__hamburger btn_show" : "navbar__hamburger btn_hide"} onClick={() => setMenuShow(true)}><FaBars /></div>
-            <div className={menuShow ? "navbar__close btn_show" : "navbar__close btn_hide"} ><MdClose onClick={() => setMenuShow(false)} /></div>
-            <div className={menuShow ? "navbar__wrapper show" : "navbar__wrapper hide"}>
+            <button
+                type="button"
+                className={!menuShow ? "navbar__hamburger btn_show" : "navbar__hamburger btn_hide"}
+                aria-label="Відкрити меню"
+                aria-controls="main-navigation-menu"
+                aria-expanded={menuShow}
+                onClick={() => setMenuShow(true)}
+            >
+                <FaBars aria-hidden="true" />
+            </button>
+            <button
+                type="button"
+                className={menuShow ? "navbar__close btn_show" : "navbar__close btn_hide"}
+                aria-label="Закрити меню"
+                aria-controls="main-navigation-menu"
+                onClick={() => setMenuShow(false)}
+            >
+                <MdClose aria-hidden="true" />
+            </button>
+            <div
+                id="main-navigation-menu"
+                className={menuShow ? "navbar__wrapper show" : "navbar__wrapper hide"}
+                aria-hidden={!menuShow}
+            >
 
                 <nav className="nav">
                     <ul className="nav__list">
