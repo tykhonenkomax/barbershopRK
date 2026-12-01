@@ -9,7 +9,7 @@ jest.mock('axios', () => ({
     default: {}
 }));
 
-test('keeps the booking call to action only in navigation', () => {
+test('shows the booking call to action in the hero for the burger layout and in the open menu', () => {
     const { container } = render(
         <Provider store={store}>
             <Header />
@@ -24,7 +24,11 @@ test('keeps the booking call to action only in navigation', () => {
     const menuButton = within(header).getByRole('button', { name: 'Відкрити меню' });
     const menu = header.querySelector('#main-navigation-menu');
 
-    expect(within(hero).queryByText('Записатися')).toBeNull();
+    const heroBooking = within(hero).getByRole('link', { name: 'Записатися' });
+    expect(heroBooking.className).toBe('hero__btn');
+    expect(heroBooking.getAttribute('href')).toBe(
+        'https://w.wlaunch.net/c/rock_n_roll_hair/b/4926a617-9693-11ea-8c6f-75bfbdeb2ab4/s'
+    );
     expect(within(header).queryByRole('link', { name: 'Записатися' })).toBeNull();
     expect(menuButton.getAttribute('aria-expanded')).toBe('false');
     expect(menuButton.getAttribute('aria-controls')).toBe('main-navigation-menu');

@@ -24,11 +24,16 @@
         width: 100%;
         text-align: start;
     }
+    // The desktop header already shows "Записатися", so the hero button is for the burger layout only.
     &__btn {
-        position: absolute;
-        right: 20px;
-        margin-top: 8rem;
-        justify-content: end;
+        display: none;
+    }
+
+    @media screen and (max-width: 1280px) {
+        &__btn {
+            display: inline-flex;
+            margin-top: 4rem;
+        }
     }
 
     &__descr {
