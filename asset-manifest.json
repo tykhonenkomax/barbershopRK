@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/barbershopRK/static/css/main.3956cc9b.css",
-    "main.js": "/barbershopRK/static/js/main.f947201c.js",
+    "main.css": "/barbershopRK/static/css/main.45ec0a8b.css",
+    "main.js": "/barbershopRK/static/js/main.03af10e1.js",
     "static/media/brush.png": "/barbershopRK/static/media/brush.8e42cd973831e2cd5355.png",
     "static/media/avatar1.png": "/barbershopRK/static/media/avatar1.5bbfad685ccdbecbbb1f.png",
     "static/media/grid2.jpg": "/barbershopRK/static/media/grid2.b57454d4b6f83a1415c7.jpg",
@@ -44,11 +44,11 @@
     "static/media/logo-rk.png": "/barbershopRK/static/media/logo-rk.b30ca7e0a7a0c3b875bc.png",
     "index.html": "/barbershopRK/index.html",
     "static/media/loader.svg": "/barbershopRK/static/media/loader.34aceca2becb0ee5381c7fa8ec9a059d.svg",
-    "main.3956cc9b.css.map": "/barbershopRK/static/css/main.3956cc9b.css.map",
-    "main.f947201c.js.map": "/barbershopRK/static/js/main.f947201c.js.map"
+    "main.45ec0a8b.css.map": "/barbershopRK/static/css/main.45ec0a8b.css.map",
+    "main.03af10e1.js.map": "/barbershopRK/static/js/main.03af10e1.js.map"
   },
   "entrypoints": [
-    "static/css/main.3956cc9b.css",
-    "static/js/main.f947201c.js"
+    "static/css/main.45ec0a8b.css",
+    "static/js/main.03af10e1.js"
   ]
 }
