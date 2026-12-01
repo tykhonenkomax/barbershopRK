@@ -149,9 +149,19 @@
 
     @media screen and (max-width: 780px) {
         &__info-list {
-            width: 95%;
+            width: 100%;
             margin-bottom: 0.5rem;
             margin-top: 0.5rem;
+        }
+
+        // The reset zeroes ul[class] padding, so the side gap lives on the rows.
+        &__info-item {
+            padding: 0 1.6rem;
+        }
+
+        &__info-title {
+            margin-left: 1.2rem;
+            text-align: right;
         }
 
         &__btns-img {
@@ -166,7 +176,7 @@
 
     @media screen and (max-width: 620px) {
         &__info-list {
-            width: 95%;
+            width: 100%;
             margin-bottom: 0.5rem;
             margin-top: 0.5rem;
         }
@@ -182,7 +192,7 @@
 
     @media screen and (max-width: 480px) {
         &__info-list {
-            width: 95%;
+            width: 100%;
             margin-bottom: 0.5rem;
             margin-top: 0.5rem;
         }

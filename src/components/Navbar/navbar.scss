@@ -26,8 +26,15 @@
             align-items:center;
         }      
 
+        // Booking button after the links: keep clear of the last link and its decorative frame.
+        &__list > a {
+            flex-shrink: 0;
+            margin-left: 4rem;
+        }
+
         &__item {
             font-size: $text-font-size;
+            white-space: nowrap;
 
             &.active a{
                 color: $first-color;
@@ -169,6 +176,10 @@
                 &__item:not(:last-child) {
                     margin: 0;
                     margin-bottom: 2rem;
+                }
+
+                &__list > a {
+                    margin: 2rem 0 0;
                 }
 
                 &__item a {

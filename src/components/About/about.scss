@@ -95,8 +95,11 @@
             font-size: $text-font-size;
         }
 
-        &__descr {
-            font-size: $normal-font-size;
+        // Paragraphs get their size from the global p rule, so set it on them directly.
+        &__descr p {
+            font-size: 1.6rem;
+            line-height: 2.5rem;
+            letter-spacing: 0.15rem;
         }
     }
 
@@ -106,8 +109,14 @@
             line-height: 4rem;
         }
 
-        &__descr {
-            line-height: 2.5rem;
+        &__descr p {
+            font-size: 1.5rem;
+            line-height: 2.3rem;
+            letter-spacing: 0.1rem;
+        }
+
+        &__descr p + p {
+            margin-top: 1.2rem;
         }
     }
 }
